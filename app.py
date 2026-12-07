@@ -1,8 +1,6 @@
 Nested condition
-
 marks =100
 lab = 90
-
 if marks >= 60:
     print("pass")
     if lab >= 90:
