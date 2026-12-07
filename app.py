@@ -1,6 +1,6 @@
 Nested condition
 
-marks = 90
+marks = 200
 lab = 90
 
 if marks >= 60:
